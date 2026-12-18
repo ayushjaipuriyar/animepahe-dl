@@ -9,7 +9,7 @@
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 
-A feature-rich, high-performance anime downloader for AnimePahe with both CLI and GUI interfaces. Built with Python, featuring concurrent downloads, resume support, and cross-platform compatibility.
+A feature-rich, high-performance anime downloader for AnimePahe with CLI, GUI, and a Python API. Built with Python, featuring concurrent downloads, resume support, and cross-platform compatibility.
 
 ![Screenshot](ss1.png)
 
@@ -574,7 +574,7 @@ See [docker-compose.yml](docker-compose.yml) for configuration options.
 
 ## 🔧 Advanced Usage
 
-### Using as a Python Library
+### Using as a Python Library (API)
 
 ```python
 from anime_downloader.api import AnimePaheAPI, Downloader
