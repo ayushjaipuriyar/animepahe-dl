@@ -11,7 +11,6 @@
 
 A feature-rich, high-performance anime downloader for AnimePahe with CLI, GUI, and a Python API. Built with Python, featuring concurrent downloads, resume support, and cross-platform compatibility.
 
-![Screenshot](ss1.png)
 
 ## 📋 Table of Contents
 
